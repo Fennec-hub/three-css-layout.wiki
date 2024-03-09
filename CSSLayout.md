@@ -1,5 +1,3 @@
-# CSSLayout
-
 `CSSLayout` seamlessly adapts its child `CSSLayoutObject` objects to the referenced HTML layout, efficiently manages there positioning, scaling and rotation, ensuring responsive and dynamic layouts within a Three.js scene.
 
 ## Properties
