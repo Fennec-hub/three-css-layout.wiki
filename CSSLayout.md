@@ -10,23 +10,43 @@ The main `HTMLElement` layout.
 
 ## Methods
 
-### constructor(element: HTMLElement | string)
+### constructor
+
+````typescript
+constructor(element: HTMLElement | string)
+````
 
 Take the main layout as an `HTMLElement` or a CSS query selector string, example `"#layout"`.
 
-### .fitCamera(camera: PerspectiveCamera | OrthographicCamera, fit: "cover" | "contain" | "fill", lookAtCamera: boolean)
+### .fitCamera 
+
+````typescript
+fitCamera(camera: PerspectiveCamera | OrthographicCamera, fit: "cover" | "contain" | "fill", lookAtCamera: boolean)
+````
 
 Typically used to overlay three.js scene over an HTML layout. It will map all the `CSSLayoutObject` children position and scale in relation to the camera viewport, `fit` simulate CSS's `object-fit` property, set it to `"cover"` if you also need to map the layout scroll.
 
-### .fitPlane(width: number, height: number)
+### .fitPlane
+
+````typescript
+.fitPlane(width: number, height: number)
+````
 
 Map all the `CSSLayoutObject` children position and scale in relation to a plane defined by its `width` and `height`.
 
-### .scroll(listen: boolean, scrollElement?: HTMLElement)
+### .scroll
+
+````typescript
+.scroll(listen: boolean, scrollElement?: HTMLElement)
+````
 
 listen or stop listening the scroll event, set the `CSSLayout.position.y` accordingly. `scrollElement` is optional if not set will listen the `window` scroll event.
 
-### .updateObjects(updateElements: boolean = false, updateObjects: boolean = false)
+### .updateObjects
+
+````typescript
+.updateObjects(updateElements: boolean = false, updateObjects: boolean = false)
+````
 
 Typically used inside the animation loop in conjunction with CSS keyframes animations or transitions. Will update all the `CSSLayoutObject` children transformations. Both parameters are defaulted to false for performance.
 
