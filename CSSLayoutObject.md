@@ -10,11 +10,11 @@ Emulate CSS's `object-fit` property, can be `"contain"`, `"fill"` or `"cover"`, 
 
 The reference `HTMLElement`.
 
-### objectNeedsUpdate
+### .objectNeedsUpdate
 
 Set to `true` to recompute the `Object3D`'s `boundingBox` (less performant).
 
-### elementNeedsUpdate
+### .elementNeedsUpdate
 
 Set to `true` to recompute the related `HTMLElement`'s `clientBoundingBox` (less performant), default `false`.
 
@@ -31,7 +31,7 @@ constructor(domElement: HTMLElement | string, fit: "cover" | "contain" | "fill")
 - `domElement`: The reference element, can be an `HTMLElement` or a CSS querySelector string, example `"#my-3d-model"`.
 - `fit`: Emulate CSS's `object-fit` property, can be`"contain"`, `"fill"` or `"cover"`, default `"contain"`.
 
-### fitLayout
+### .fitLayout
 
 ````typescript
 fitLayout(updateElement: boolean, updateObject: boolean)
